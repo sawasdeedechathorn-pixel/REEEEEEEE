@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>LINE Flex Carousel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        pre {
+            background: #111;
+            color: #0f0;
+            padding: 15px;
+            overflow-x: auto;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>LINE Flex Message : Carousel</h2>
+    <p>โค้ด JSON สำหรับใช้งานกับ LINE Messaging API</p>
+
+    <pre id="json"></pre>
+
+    <script>
+        const flexMessage = {
+            "type": "carousel",
+            "contents": [
+                {
+                    "type": "bubble",
+                    "body": {
+                        "type": "box",
+                        "layout": "vertical",
+                        "contents": [
+                            {
+                                "type": "image",
+                                "url": "https://img5.pic.in.th/file/secure-sv1/ColorfulIllustrativeBookFairFlyer-ezgif.com-gif-to-apng-converter-1.png",
+                                "size": "full",
+                                "animated": true,
+                                "aspectMode": "cover",
+                                "aspectRatio": "2.3:3"
+                            },
+                            {
+                                "type": "button",
+                                "action": {
+                                    "type": "uri",
+                                    "uri": "http://linecorp.com/",
+                                    "label": " "
+                                },
+                                "position": "absolute",
+                                "offsetTop": "75%",
+                                "offsetEnd": "50%",
+                                "gravity": "bottom",
+                                "offsetStart": "5%",
+                                "offsetBottom": "13%"
+                            }
+                        ],
+                        "paddingAll": "none"
+                    }
+                },
+                {
+                    "type": "bubble",
+                    "hero": {
+                        "type": "image",
+                        "url": "https://img5.pic.in.th/file/secure-sv1/13dc2714a36fdd123.png",
+                        "size": "full",
+                        "aspectMode": "cover",
+                        "aspectRatio": "2.9:3",
+                        "animated": true,
+                        "action": {
+                            "type": "uri",
+                            "label": "action",
+                            "uri": "https://youtube.com/shorts/TJGBRtuGlp4?feature=shared"
+                        }
+                    },
+                    "body": {
+                        "type": "box",
+                        "layout": "vertical",
+                        "backgroundColor": "#000000",
+                        "contents": [
+                            {
+                                "type": "text",
+                                "text": "Tim Cook",
+                                "weight": "bold",
+                                "size": "md",
+                                "color": "#FFFFFF",
+                                "wrap": true
+                            },
+                            {
+                                "type": "text",
+                                "text": "แนะนำโดย : นตท.ชนาธิป หนูสังข์",
+                                "size": "sm",
+                                "color": "#FFFFFF",
+                                "wrap": true
+                            }
+                        ]
+                    }
+                },
+                {
+                    "type": "bubble",
+                    "hero": {
+                        "type": "image",
+                        "url": "https://img5.pic.in.th/file/secure-sv1/2261743bc7b036fab.png",
+                        "size": "full",
+                        "aspectMode": "cover",
+                        "aspectRatio": "2.9:3",
+                        "animated": true,
+                        "action": {
+                            "type": "uri",
+                            "label": "action",
+                            "uri": "https://youtube.com/shorts/s_a3Cp8tuSw?si=AKE4uG8FL1yf1Owj"
+                        }
+                    },
+                    "body": {
+                        "type": "box",
+                        "layout": "vertical",
+                        "backgroundColor": "#868686",
+                        "contents": [
+                            {
+                                "type": "text",
+                                "text": "หลัง 6 ตุลาฯ",
+                                "weight": "bold",
+                                "size": "md",
+                                "color": "#FFFFFF",
+                                "wrap": true
+                            },
+                            {
+                                "type": "text",
+                                "text": "แนะนำโดย : นตท.ฐปกฤช ศิริสิมะ",
+                                "size": "sm",
+                                "color": "#FFFFFF",
+                                "wrap": true
+                            }
+                        ]
+                    }
+                }
+            ]
+        };
+
+        document.getElementById("json").textContent =
+            JSON.stringify(flexMessage, null, 2);
+    </script>
+
+</body>
+</html>
